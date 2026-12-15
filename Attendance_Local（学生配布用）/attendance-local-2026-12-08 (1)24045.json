@@ -1,0 +1,436 @@
+{
+  "format": 1,
+  "revision": 61,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2",
+      "number": "24045",
+      "name": "PUSHKAR",
+      "kana": "プスカル",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "f614670a-a7af-4b77-ab13-8220d3b4deb3",
+          "classId": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "142e2f65-0b70-437a-910d-af6070cfe207",
+          "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "65091678-714b-41e7-a189-9885070b10e7",
+          "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "7d04fcd3-c898-4613-8ad6-69dbd63d0538",
+      "number": "24054",
+      "name": "SUJAN",
+      "kana": "スザン",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "2672a2ed-64e1-4a5a-b1a6-2c038edc3ac8",
+          "classId": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "2c9a3201-35a2-4aa1-a62a-4ddb8a58f0f8",
+          "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "6bec978b-093a-428b-89c7-ae40b9e7889b",
+          "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+      "name": "201",
+      "year": "2026"
+    },
+    {
+      "id": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+      "name": "301",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "10696f48-7b1d-455b-8be8-41643e9abd53",
+      "code": "ABC",
+      "name": "SHARMA",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    },
+    {
+      "id": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+      "code": "CBA",
+      "name": "PUSHKAR",
+      "start": "2026-04-01",
+      "end": "2026-12-31"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fc23f794-5b24-4b31-9a81-5bcc6e0d4cd0",
+      "date": "2026-12-08",
+      "period": "AM2",
+      "classId": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+      "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "201",
+      "subjectName": "SHARMA",
+      "teacherName": "管理者（確認用）"
+    },
+    {
+      "id": "34653f75-cfce-4ae1-9ee3-4addec908418",
+      "date": "2026-12-08",
+      "period": "AM1",
+      "classId": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+      "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+      "teacherId": "admin",
+      "state": "held",
+      "className": "301",
+      "subjectName": "PUSHKAR",
+      "teacherName": "管理者（確認用）"
+    }
+  ],
+  "attendance": {
+    "fc23f794-5b24-4b31-9a81-5bcc6e0d4cd0": {
+      "version": 1,
+      "records": {
+        "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T02:28:05.913Z",
+      "updatedBy": "admin"
+    },
+    "34653f75-cfce-4ae1-9ee3-4addec908418": {
+      "version": 1,
+      "records": {
+        "7d04fcd3-c898-4613-8ad6-69dbd63d0538": {
+          "status": "present",
+          "minutes": 0,
+          "reason": ""
+        }
+      },
+      "updatedAt": "2026-12-08T02:28:15.250Z",
+      "updatedBy": "admin"
+    }
+  },
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "4db99833-8d04-475f-94d9-086ba503118e",
+      "time": "2026-12-08T02:23:41.153Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "JSON読込",
+      "target": "all",
+      "before": null,
+      "after": {
+        "students": 0,
+        "lessons": 0
+      },
+      "reason": "確認して復元"
+    },
+    {
+      "id": "d190a493-90d7-4b64-991b-4459ffe1afe6",
+      "time": "2026-12-08T02:24:39.588Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+      "before": null,
+      "after": {
+        "id": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+        "name": "201",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "e21943e0-5b34-4901-8fbe-bcdbfcb2adc5",
+      "time": "2026-12-08T02:24:46.709Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+      "before": null,
+      "after": {
+        "id": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+        "name": "301",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "fdc926fb-a118-4872-a216-685cfdfc78e3",
+      "time": "2026-12-08T02:25:36.656Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "10696f48-7b1d-455b-8be8-41643e9abd53",
+      "before": null,
+      "after": {
+        "id": "10696f48-7b1d-455b-8be8-41643e9abd53",
+        "code": "ABC",
+        "name": "SHARMA",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "1f6d1c1b-b2e5-4893-a53f-389a6ed39a2b",
+      "time": "2026-12-08T02:26:19.313Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+      "before": null,
+      "after": {
+        "id": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+        "code": "CBA",
+        "name": "PUSHKAR",
+        "start": "2026-04-01",
+        "end": "2026-12-31"
+      },
+      "reason": ""
+    },
+    {
+      "id": "31eaab40-e295-4f04-b64e-6360bf00c2c0",
+      "time": "2026-12-08T02:26:45.510Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2",
+      "before": null,
+      "after": {
+        "id": "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2",
+        "number": "24045",
+        "name": "PUSHKAR",
+        "kana": "プスカル",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "f614670a-a7af-4b77-ab13-8220d3b4deb3",
+            "classId": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "142e2f65-0b70-437a-910d-af6070cfe207",
+            "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "65091678-714b-41e7-a189-9885070b10e7",
+            "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "f04b61aa-228a-45eb-b110-4ed2de5d5698",
+      "time": "2026-12-08T02:27:18.156Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "7d04fcd3-c898-4613-8ad6-69dbd63d0538",
+      "before": null,
+      "after": {
+        "id": "7d04fcd3-c898-4613-8ad6-69dbd63d0538",
+        "number": "24054",
+        "name": "SUJAN",
+        "kana": "スザン",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "2672a2ed-64e1-4a5a-b1a6-2c038edc3ac8",
+            "classId": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "2c9a3201-35a2-4aa1-a62a-4ddb8a58f0f8",
+            "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "6bec978b-093a-428b-89c7-ae40b9e7889b",
+            "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "b8e11c1c-e668-4670-9ea5-0e5ff4ce3535",
+      "time": "2026-12-08T02:27:33.480Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "fc23f794-5b24-4b31-9a81-5bcc6e0d4cd0",
+      "before": null,
+      "after": {
+        "id": "fc23f794-5b24-4b31-9a81-5bcc6e0d4cd0",
+        "date": "2026-12-08",
+        "period": "AM2",
+        "classId": "dab4a8bf-f48e-4829-88b7-35ad98034157",
+        "subjectId": "10696f48-7b1d-455b-8be8-41643e9abd53",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "201",
+        "subjectName": "SHARMA",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "98766493-b470-4959-9c6f-226d836b01c8",
+      "time": "2026-12-08T02:27:51.313Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "授業",
+      "target": "34653f75-cfce-4ae1-9ee3-4addec908418",
+      "before": null,
+      "after": {
+        "id": "34653f75-cfce-4ae1-9ee3-4addec908418",
+        "date": "2026-12-08",
+        "period": "AM1",
+        "classId": "8f146fba-5c83-458f-8cf6-c01dffd337d9",
+        "subjectId": "8c4e523f-7e70-45e7-ab75-dab3b9d200bf",
+        "teacherId": "admin",
+        "state": "held",
+        "className": "301",
+        "subjectName": "PUSHKAR",
+        "teacherName": "管理者（確認用）"
+      },
+      "reason": ""
+    },
+    {
+      "id": "f7867722-ef81-4046-bb32-fc2a37d5bfa5",
+      "time": "2026-12-08T02:28:05.913Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "fc23f794-5b24-4b31-9a81-5bcc6e0d4cd0",
+      "before": {
+        "studentId": "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "cb342fc2-10ee-4e0e-a7b5-f7342c88e5b2",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    },
+    {
+      "id": "dd4a8259-e17c-4b3e-a3eb-84a1c266f529",
+      "time": "2026-12-08T02:28:15.250Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "出欠",
+      "target": "34653f75-cfce-4ae1-9ee3-4addec908418",
+      "before": {
+        "studentId": "7d04fcd3-c898-4613-8ad6-69dbd63d0538",
+        "status": "unset",
+        "minutes": null,
+        "reason": ""
+      },
+      "after": {
+        "studentId": "7d04fcd3-c898-4613-8ad6-69dbd63d0538",
+        "status": "present",
+        "minutes": 0,
+        "reason": ""
+      },
+      "reason": "初回入力"
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
